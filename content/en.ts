@@ -68,8 +68,8 @@ export const en: Content = {
         body: "API design and server logic with Nest.js, or Django and FastAPI when the project calls for it.",
       },
       {
-        title: "Full projects, from zero",
-        body: "One person for the whole journey: design, front-end, back-end and launch, with no juggling of multiple teams.",
+        title: "Online shops & admin panels",
+        body: "Storefronts where customers can configure products, with an admin panel to manage the catalog, stock and discounts.",
       },
     ],
   },

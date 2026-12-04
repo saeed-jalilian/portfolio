@@ -11,7 +11,7 @@ export function Nav({ c }: { c: Content }) {
   ];
 
   return (
-    <header className="sticky top-0 z-10 border-b border-line bg-nav-bg">
+    <header className="sticky top-0 z-10 border-b border-line bg-nav-bg backdrop-blur-md">
       <nav className="page-container flex flex-wrap items-center justify-between gap-3 py-3 sm:gap-4">
         <a href="#top" className="flex items-center gap-3">
           <LogoMark size={36} title="" />
