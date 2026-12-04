@@ -2,6 +2,13 @@ export type Locale = "fa" | "en";
 
 export type ContactId = "telegram" | "email" | "phone" | "whatsapp" | "github";
 
+export interface ProjectImage {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+}
+
 export interface Project {
   name: string;
   description: string;
@@ -12,7 +19,9 @@ export interface Project {
   tags: string[];
   role: string;
   statusValue: string;
-  image: { src: string; width: number; height: number; alt: string };
+  image: ProjectImage;
+  /** Extra screenshots shown in one row under the details, sized to share a height. */
+  gallery?: ProjectImage[];
 }
 
 export interface Content {

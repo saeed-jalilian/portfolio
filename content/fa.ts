@@ -1,3 +1,4 @@
+import { shots } from "./images";
 import type { Content } from "./types";
 
 export const fa: Content = {
@@ -47,12 +48,12 @@ export const fa: Content = {
         tags: ["Next.js", "Nest.js"],
         role: "طراحی، فرانت‌اند، بک‌اند",
         statusValue: "آنلاین",
-        image: {
-          src: "/work/mia-candle.jpg",
-          width: 1440,
-          height: 780,
-          alt: "فروشگاه میا کندل: صفحه‌ی اصلی با تصویر یک شمع دست‌ساز و دکمه‌ی مشاهده‌ی محصولات.",
-        },
+        image: { ...shots.miaHome, alt: "فروشگاه میا کندل: صفحه‌ی اصلی با تصویر یک شمع دست‌ساز و دکمه‌ی مشاهده‌ی محصولات." },
+        gallery: [
+          { ...shots.miaProduct, alt: "صفحه‌ی یک محصول میا کندل در دسکتاپ، با قیمت و انتخاب جنس موم، فتیله و رایحه." },
+          { ...shots.miaMobileHome, alt: "صفحه‌ی اصلی میا کندل در موبایل." },
+          { ...shots.miaMobileOptions, alt: "گزینه‌های محصول در موبایل: موم، فتیله، رنگ و رایحه، با دکمه‌ی افزودن به سبد خرید." },
+        ],
       },
     ],
   },

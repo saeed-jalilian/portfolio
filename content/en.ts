@@ -1,3 +1,4 @@
+import { shots } from "./images";
 import type { Content } from "./types";
 
 export const en: Content = {
@@ -47,12 +48,12 @@ export const en: Content = {
         tags: ["Next.js", "Nest.js"],
         role: "Design, front-end, back-end",
         statusValue: "Live",
-        image: {
-          src: "/work/mia-candle.jpg",
-          width: 1440,
-          height: 780,
-          alt: "The Mia Candle storefront: a hero with a handmade candle and a link to the products.",
-        },
+        image: { ...shots.miaHome, alt: "The Mia Candle storefront: a hero with a handmade candle and a link to the products." },
+        gallery: [
+          { ...shots.miaProduct, alt: "A Mia Candle product page on desktop, with the price and choices for wax, wick and fragrance." },
+          { ...shots.miaMobileHome, alt: "The Mia Candle home page on a phone." },
+          { ...shots.miaMobileOptions, alt: "Product options on a phone: wax, wick, color and fragrance, with an add-to-cart button." },
+        ],
       },
     ],
   },
