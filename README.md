@@ -53,3 +53,7 @@ ops/            deployment scripts for the production server (see ops/README.md)
 ## Deployment
 
 The production site is built from this repository on a Linux server and served by Caddy. The scripts and the full guide are in [`ops/`](ops/README.md).
+
+## License
+
+The code is available under the [MIT License](LICENSE). The site's content and branding are not: the text and personal details, the name and logo, the brand kit, the icons and the project screenshots are all rights reserved. You're welcome to use the code for your own site, but please replace them with your own. See [LICENSE](LICENSE) for the exact list.

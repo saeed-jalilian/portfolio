@@ -1,0 +1,42 @@
+This repository contains two kinds of material under different terms.
+
+1. Source code: the MIT License below applies to the code in this repository
+   (for example app/, components/, lib/, ops/ and the configuration files),
+   except for the material listed in part 2.
+
+2. Content and branding: all rights reserved. The following are NOT licensed
+   under the MIT License and may not be copied, modified or redistributed
+   without prior written permission:
+   - the site's text and personal details, including everything in content/
+   - the name "Saeed Jalilian", the "sj/" logo and the brand kit, including
+     everything in design/, the logo drawing in components/Logo.tsx, and the
+     icons and images in app/ (favicon.ico, icon.svg, apple-icon.png) and
+     public/
+   - the project screenshots in public/work/
+
+You may use the code to build your own site, but replace the content and
+branding with your own.
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Saeed Jalilian
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
